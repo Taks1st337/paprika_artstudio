@@ -2904,3 +2904,20 @@ select.form__input {
     font-size: 1rem;
   }
 }
+
+/* Телефони в блоці запису: номери стовпчиком, підпис у рядок з першим номером */
+.phones {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+.phones__list {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Перший рядок тексту — на рівні центру іконки (36px) */
+.facts li > :last-child {
+  padding-top: calc((36px - 1lh) / 2);
+}

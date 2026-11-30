@@ -205,7 +205,7 @@ function booking(site, mc) {
       <span class="section__eyebrow">Запис</span>
       <h2 id="book-title">Записатися на майстер-клас «${esc(mc.title)}»</h2>
       <p>Залиште телефон, і ми передзвонимо, щоб підтвердити участь. Якщо дитині потрібна особлива підтримка — просто напишіть про це в коментарі.</p>
-      <p><b>Телефон:</b> <a href="tel:+380671717288">+380 67 171 72 88</a>, <a href="tel:+380938850040">+380 93 885 00 40</a></p>
+      <p class="phones"><b>Телефон:</b> <span class="phones__list"><a href="tel:+380671717288">+380 67 171 72 88</a><a href="tel:+380938850040">+380 93 885 00 40</a></span></p>
     </div>
 
     <form class="form" id="booking-form" novalidate>

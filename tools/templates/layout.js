@@ -78,7 +78,6 @@ function header(base, bookHref) {
           <li><a class="nav__link" href="${home}#about">Про нас</a></li>
           <li><a class="nav__link is-active" href="${base}masterclasses.html" aria-current="page">Майстер-класи</a></li>
           <li><a class="nav__link" href="${home}#team">Майстри</a></li>
-          <li><a class="nav__link" href="${home}#book">Запис</a></li>
         </ul>
         <a class="btn nav__cta-mobile" href="${bookHref}">Записатися</a>
       </nav>
