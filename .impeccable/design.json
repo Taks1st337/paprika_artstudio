@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "title": "Design System: Paprika Artstudio",
+  "extensions": {
+    "colorMeta": {
+      "paprika-button": { "role": "primary", "displayName": "Paprika Button", "canonical": "#cd4b16", "tonalRamp": ["#3d1505", "#62220a", "#8c310f", "#b54114", "#cd4b16", "#e8774a", "#f4ab8c", "#fbe0d4"] },
+      "paprika-orange": { "role": "primary", "displayName": "Paprika Orange", "canonical": "#e8591a", "tonalRamp": ["#421806", "#6b270a", "#97370e", "#c24813", "#e8591a", "#f08451", "#f7b591", "#fde5d8"] },
+      "paprika-deep": { "role": "primary", "displayName": "Paprika Deep", "canonical": "#c84610" },
+      "paprika-glow": { "role": "primary", "displayName": "Paprika Glow", "canonical": "#ff8a4c" },
+      "apricot": { "role": "tertiary", "displayName": "Apricot", "canonical": "#f4a06e" },
+      "peach-milk": { "role": "tertiary", "displayName": "Peach Milk", "canonical": "#fde4d6" },
+      "peach-milk-hover": { "role": "tertiary", "displayName": "Peach Milk Hover", "canonical": "#fbd3bd" },
+      "sunflower": { "role": "secondary", "displayName": "Sunflower", "canonical": "#f6b93b", "tonalRamp": ["#3f2c05", "#694a09", "#94690e", "#c58d16", "#f6b93b", "#f9cc6f", "#fbdea3", "#fdf1d7"] },
+      "garden-green": { "role": "secondary", "displayName": "Garden Green", "canonical": "#5f8f3b", "tonalRamp": ["#1a2810", "#2b4219", "#3f6526", "#5f8f3b", "#7fa95f", "#a3c38a", "#cfe5ba", "#f0f7e8"] },
+      "garden-green-deep": { "role": "secondary", "displayName": "Garden Green Deep", "canonical": "#3f6526" },
+      "sprout-wash": { "role": "secondary", "displayName": "Sprout Wash", "canonical": "#f0f7e8" },
+      "mint-leaf": { "role": "secondary", "displayName": "Mint Leaf", "canonical": "#cfe5ba" },
+      "cocoa-ink": { "role": "neutral", "displayName": "Cocoa Ink", "canonical": "#33291f", "tonalRamp": ["#1c1711", "#33291f", "#5e4f43", "#76665a", "#a39385", "#cdbfb2", "#f6e9dc", "#fff9f3"] },
+      "cocoa-soft": { "role": "neutral", "displayName": "Cocoa Soft", "canonical": "#5e4f43" },
+      "clay-muted": { "role": "neutral", "displayName": "Clay Muted", "canonical": "#76665a" },
+      "flour-surface": { "role": "neutral", "displayName": "Flour Surface", "canonical": "#fff9f3" },
+      "linen-line": { "role": "neutral", "displayName": "Linen Line", "canonical": "#f6e9dc" },
+      "paper-white": { "role": "neutral", "displayName": "Paper White", "canonical": "#ffffff" },
+      "footer-cream": { "role": "neutral", "displayName": "Footer Cream", "canonical": "#e8dccf" },
+      "tint-cook": { "role": "tertiary", "displayName": "Кулінарія wash", "canonical": "#fde4d6" },
+      "tint-craft": { "role": "tertiary", "displayName": "Ремесла wash", "canonical": "#f6e9dc" },
+      "tint-paint": { "role": "tertiary", "displayName": "Малювання wash", "canonical": "#fdf0cf" },
+      "tint-decor": { "role": "tertiary", "displayName": "Декор і подарунки wash", "canonical": "#fbe3ea" },
+      "tint-nature": { "role": "tertiary", "displayName": "Природа wash", "canonical": "#e6f1dc" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page h1 only; hero highlights its last phrase in Paprika Orange." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles." },
+      "title": { "displayName": "Title", "purpose": "Card titles, master names, subheads, quotes." },
+      "body": { "displayName": "Body", "purpose": "Running text, max 64ch." },
+      "label": { "displayName": "Eyebrow", "purpose": "Uppercase section eyebrows in Paprika Deep." }
+    },
+    "shadows": [
+      { "name": "resting", "value": "0 2px 8px rgba(51, 41, 31, 0.06)", "purpose": "Cards and scrolled header at rest." },
+      { "name": "lifted", "value": "0 10px 30px rgba(51, 41, 31, 0.08)", "purpose": "Hovered cards and tiles; booking form panel." },
+      { "name": "accent", "value": "0 10px 28px rgba(232, 89, 26, 0.22)", "purpose": "Logo disc in the mosaic, master badges." },
+      { "name": "button", "value": "0 10px 24px rgba(200, 70, 16, 0.28)", "purpose": "Booking CTA at rest." },
+      { "name": "button-hover", "value": "0 14px 30px rgba(232, 89, 26, 0.3), 0 0 0 5px rgba(246, 185, 59, 0.22)", "purpose": "Warm shadow plus sunflower halo on hovered buttons." }
+    ],
+    "motion": [
+      { "name": "transition", "value": "0.25s ease", "purpose": "Default for colour, shadow and lift changes." },
+      { "name": "photo-zoom", "value": "transform 0.5s ease", "purpose": "Card photo zoom to 1.04 on hover." },
+      { "name": "master-zoom", "value": "transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1)", "purpose": "Master portrait zoom to 1.06 on hover." },
+      { "name": "cta-pulse", "value": "2.6s", "purpose": "Soft white ring breathing out of the CTA icon circle." },
+      { "name": "cta-shine-loop", "value": "4s", "purpose": "Shine sweeping the mobile bottom-bar CTA." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "420px" },
+      { "name": "sm", "value": "600px" },
+      { "name": "md", "value": "760px" },
+      { "name": "lg", "value": "900px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Paprika pill for the main action on any section.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Записатися на майстер-клас</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 13px 28px; border: 2px solid #cd4b16; border-radius: 999px; background: #cd4b16; color: #fff; font: 700 1rem Nunito, system-ui, sans-serif; text-decoration: none; transition: transform 0.25s ease, box-shadow 0.25s ease; } .ds-btn:hover { box-shadow: 0 14px 30px rgba(232,89,26,.3), 0 0 0 5px rgba(246,185,59,.22); transform: translateY(-3px); } .ds-btn:active { transform: none; } .ds-btn:focus-visible { outline: 3px solid #f6b93b; outline-offset: 2px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action beside a primary button.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Про студію</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 13px 28px; border: 2px solid #cd4b16; border-radius: 999px; background: #fff; color: #c84610; font: 700 1rem Nunito, system-ui, sans-serif; text-decoration: none; transition: background 0.25s ease, transform 0.25s ease; } .ds-btn-ghost:hover { background: #fff9f3; transform: translateY(-3px); } .ds-btn-ghost:focus-visible { outline: 3px solid #f6b93b; outline-offset: 2px; }"
+    },
+    {
+      "name": "Booking CTA",
+      "kind": "custom",
+      "refersTo": "cta-booking",
+      "description": "Signature sign-up pill with pulsing calendar circle and passing shine.",
+      "html": "<a class=\"ds-cta\" href=\"#\">Записатися на цей майстер-клас<span class=\"ds-cta__icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"17\" rx=\"3\"/><path d=\"M8 2v4M16 2v4M3 10h18M9 15l2 2 4-4\"/></svg></span></a>",
+      "css": ".ds-cta { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 14px; min-height: 58px; padding: 7px 7px 7px 26px; border-radius: 999px; background: #cd4b16; box-shadow: 0 10px 24px rgba(200,70,16,.28); color: #fff; font: 700 1.05rem Nunito, system-ui, sans-serif; text-decoration: none; transition: transform .25s ease, box-shadow .25s ease; } .ds-cta::after { content: ''; position: absolute; top: 0; left: -60%; width: 40%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); transform: skewX(-20deg); pointer-events: none; } .ds-cta__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #c84610; transition: transform .3s ease; animation: ds-pulse 2.6s infinite; } .ds-cta:hover { box-shadow: 0 14px 30px rgba(232,89,26,.3), 0 0 0 5px rgba(246,185,59,.22); transform: translateY(-3px); } .ds-cta:hover::after { animation: ds-shine .8s ease; } .ds-cta:hover .ds-cta__icon { transform: translateX(3px) rotate(-8deg); } .ds-cta:focus-visible { outline: 3px solid #f6b93b; outline-offset: 3px; } @keyframes ds-pulse { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,.55); } 70%, 100% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } } @keyframes ds-shine { to { left: 130%; } } @media (prefers-reduced-motion: reduce) { .ds-cta, .ds-cta__icon { animation: none; transition: none; } .ds-cta::after { display: none; } }"
+    },
+    {
+      "name": "Share Button",
+      "kind": "button",
+      "refersTo": "share-button",
+      "description": "Peach secondary pill with heart circle; opens share sheet.",
+      "html": "<button class=\"ds-share\" type=\"button\"><span class=\"ds-share__icon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 21s-7-4.4-9.3-8.6C1 9.1 2.8 5 6.6 5c2.1 0 3.5 1.2 5.4 3.2C13.9 6.2 15.3 5 17.4 5c3.8 0 5.6 4.1 3.9 7.4C19 16.6 12 21 12 21z\"/></svg></span>Поділитися з друзями</button>",
+      "css": ".ds-share { display: inline-flex; align-items: center; gap: 12px; min-height: 58px; padding: 7px 22px 7px 7px; border: 0; border-radius: 999px; background: #fde4d6; color: #33291f; font: 700 1rem Nunito, system-ui, sans-serif; cursor: pointer; transition: transform .25s ease, background .25s ease; } .ds-share__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #c84610; } .ds-share:hover { background: #fbd3bd; transform: translateY(-3px); } .ds-share:focus-visible { outline: 3px solid #f6b93b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Direction filter in the catalogue; selected state is paprika.",
+      "html": "<div style=\"display:flex;gap:10px;flex-wrap:wrap\"><button class=\"ds-filter\" aria-pressed=\"true\">Усі <span class=\"ds-filter__count\">17</span></button><button class=\"ds-filter\" aria-pressed=\"false\" style=\"background:#fde4d6\">Кулінарія <span class=\"ds-filter__count\">2</span></button><button class=\"ds-filter\" aria-pressed=\"false\" style=\"background:#e6f1dc\">Природа <span class=\"ds-filter__count\">2</span></button></div>",
+      "css": ".ds-filter { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 18px; border: 2px solid #f6e9dc; border-radius: 999px; background: #fff; color: #33291f; font: 700 .95rem Nunito, system-ui, sans-serif; cursor: pointer; transition: border-color .25s ease, background .25s ease; } .ds-filter:hover { border-color: #f4a06e; } .ds-filter[aria-pressed=\"true\"] { border-color: #cd4b16; background: #cd4b16 !important; color: #fff; } .ds-filter__count { color: #5e4f43; } .ds-filter[aria-pressed=\"true\"] .ds-filter__count { color: #fff; } .ds-filter:focus-visible { outline: 3px solid #f6b93b; outline-offset: 2px; }"
+    },
+    {
+      "name": "Masterclass Card",
+      "kind": "card",
+      "refersTo": "masterclass-card",
+      "description": "Catalogue card: photo on direction wash, tag, rounded title, muted text.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card__media\"></div><div class=\"ds-card__body\"><span class=\"ds-tag\">Кулінарія</span><h3 class=\"ds-card__title\">Смачна кондитерка</h3><p class=\"ds-card__text\">Від ароматної випічки до вишуканих десертів.</p></div></article>",
+      "css": ".ds-card { display: flex; flex-direction: column; max-width: 320px; overflow: hidden; border: 1px solid #f6e9dc; border-radius: 24px; background: #fff; box-shadow: 0 2px 8px rgba(51,41,31,.06); transition: transform .25s ease, box-shadow .25s ease; } .ds-card:hover { box-shadow: 0 10px 30px rgba(51,41,31,.08); transform: translateY(-4px); } .ds-card__media { height: 180px; background: #fde4d6; } .ds-card__body { display: flex; flex-direction: column; gap: 8px; padding: 22px 24px 24px; } .ds-tag { align-self: flex-start; padding: 4px 12px; border-radius: 999px; background: #fde4d6; color: #33291f; font: 700 .8rem Nunito, system-ui, sans-serif; } .ds-card__title { margin: 0; color: #33291f; font: 700 1.2rem/1.3 Comfortaa, Nunito, sans-serif; } .ds-card__text { margin: 0; color: #76665a; font: 400 .9rem/1.5 Nunito, system-ui, sans-serif; }"
+    },
+    {
+      "name": "Direction Tile",
+      "kind": "card",
+      "refersTo": "direction-tile",
+      "description": "Homepage tile per direction in its wash, linking to the filtered catalogue.",
+      "html": "<a class=\"ds-dir\" href=\"#\"><span class=\"ds-dir__icon\">🍰</span><span class=\"ds-dir__title\">Кулінарія</span><span class=\"ds-dir__text\">Десерти, випічка, страви країн світу</span><span class=\"ds-dir__count\">2 майстер-класи</span></a>",
+      "css": ".ds-dir { display: flex; flex-direction: column; gap: 10px; max-width: 220px; padding: 22px; border-radius: 20px; background: #fde4d6; color: #33291f; text-decoration: none; transition: transform .25s ease, box-shadow .25s ease; } .ds-dir:hover { box-shadow: 0 10px 30px rgba(51,41,31,.08); transform: translateY(-4px); } .ds-dir:focus-visible { outline: 3px solid #f6b93b; outline-offset: 2px; } .ds-dir__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: #fff; color: #c84610; } .ds-dir__title { font: 700 1.05rem Comfortaa, Nunito, sans-serif; } .ds-dir__text { color: #5e4f43; font: 400 .9rem/1.5 Nunito, system-ui, sans-serif; } .ds-dir__count { color: #a63a0d; font: 700 .85rem Nunito, system-ui, sans-serif; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Booking form field with bold label and warm focus.",
+      "html": "<label class=\"ds-field\">Ім'я<input class=\"ds-input\" placeholder=\"Як вас звати\"></label>",
+      "css": ".ds-field { display: grid; gap: 6px; max-width: 320px; color: #33291f; font: 700 .95rem Nunito, system-ui, sans-serif; } .ds-input { width: 100%; padding: 12px 14px; border: 2px solid #f6e9dc; border-radius: 12px; background: #fff; color: #33291f; font: 400 17px Nunito, system-ui, sans-serif; transition: border-color .25s ease; } .ds-input:hover { border-color: #eed7c2; } .ds-input:focus { border-color: #e8591a; outline: none; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "description": "Frosted sticky header: logo wordmark, pill links, sign-up button.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav__logo\">Paprika Artstudio</span><span class=\"ds-nav__links\"><a href=\"#\">Про нас</a><a href=\"#\">Майстер-класи</a><a href=\"#\">Майстри</a></span><a class=\"ds-nav__btn\" href=\"#\">Записатися</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; padding: 0 20px; background: rgba(255,255,255,.92); border-bottom: 1px solid #f6e9dc; } .ds-nav__logo { color: #c84610; font: 700 1.15rem Comfortaa, Nunito, sans-serif; } .ds-nav__links { display: flex; gap: 4px; } .ds-nav__links a { padding: 8px 12px; border-radius: 999px; color: #33291f; font: 600 .95rem Nunito, system-ui, sans-serif; text-decoration: none; } .ds-nav__links a:hover { color: #c84610; } .ds-nav__links a:focus-visible, .ds-nav__btn:focus-visible { outline: 3px solid #f6b93b; outline-offset: 2px; } .ds-nav__btn { padding: 9px 20px; border-radius: 999px; background: #cd4b16; color: #fff; font: 700 .95rem Nunito, system-ui, sans-serif; text-decoration: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Warm Workshop Table",
+    "overview": "The site should feel like the studio's craft table on a sunny afternoon: soft pastel tiles laid out within reach, rounded edges everywhere a child's hand might touch, and the children's real work at the centre. Everything is warm, gentle and tactile. Nothing shouts, nothing is sharp, and no surface feels clinical, even though the studio sits inside a rehabilitation centre.\n\nDensity is relaxed: generous section padding, short paragraphs capped at a readable measure, big friendly headings in a rounded display face. Colour comes from food and craft materials: paprika orange for the one action that matters (sign up), sunflower yellow for focus and glow, garden green for \"free / safe / done\", and a set of soft per-direction washes (peach, linen, butter, rose, sprout) that sort the classes without labels shouting. The hero's tilted tile mosaic around the round logo is the signature image of the world.\n\nMotion is touch-like: surfaces rest low and rise a few pixels when a hand comes near; the main booking button breathes with a soft pulse and catches a passing shine. All of it switches off for people who ask for reduced motion.",
+    "keyCharacteristics": [
+      "Rounded everything: pill buttons and chips, 20–24px cards, a 48px curve under the hero.",
+      "One warm action colour (paprika) for booking; everything else is soft washes on white and flour.",
+      "Rounded geometric display type (Comfortaa) over a friendly humanist body (Nunito).",
+      "Per-direction colour washes that carry through tiles, cards, tags, filters and photo placeholders.",
+      "Real class photos and real masters; colour placeholders say honestly \"Тут буде фото з заняття\".",
+      "Soft lift on touch; calm by default; reduced motion respected everywhere."
+    ],
+    "rules": [
+      { "name": "The One Paprika Rule", "body": "Solid paprika with white text means \"sign up\" (or the selected state of a control). Do not spend it on decoration, headings or secondary actions.", "section": "colors" },
+      { "name": "The 4.5 Floor Rule", "body": "White on paprika is already at the limit. Never lighten the button background (not even on hover); express hover with lift, halo and shine instead.", "section": "colors" },
+      { "name": "The Wash Follows the Direction Rule", "body": "A class's direction colour travels with it: tile, card media fallback, tag, filter chip and placeholder all use the same wash.", "section": "colors" },
+      { "name": "The Round Voice Rule", "body": "Headings, titles, quotes and the logo wordmark are always Comfortaa; everything you read in sentences is Nunito. Headings use `text-wrap: balance`.", "section": "typography" },
+      { "name": "The Soft Lift Rule", "body": "Hover means rising: buttons lift 3px, cards and tiles 4px, master cards 8px, with photos inside zooming gently (1.04–1.06). Pressing returns to rest. Shadows are always tinted with cocoa or paprika, never neutral black.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep every interactive element a real `<a>` or `<button>` at least 44px tall, with the 3px Sunflower focus ring (2–3px offset).",
+      "Do use the direction's wash, icon and text-accent colours together wherever a class appears.",
+      "Do keep text in Cocoa Ink tones on warm white or pastel washes; check 4.5:1 for every new pair.",
+      "Do use real photos of the classes and masters; fall back to the honest coloured placeholder.",
+      "Do wrap every animation (pulse, shine, wiggle, lift, zoom) so it is disabled under `prefers-reduced-motion: reduce`.",
+      "Do round every corner: pills for controls, 20–24px for cards."
+    ],
+    "donts": [
+      "Don't lighten the paprika button on hover or put white text on Paprika Orange (`#e8591a`, 3.57:1).",
+      "Don't use solid paprika for anything other than booking and selected states.",
+      "Don't use pure black, cold greys or neutral shadows; ink and shadows stay cocoa-tinted.",
+      "Don't introduce sharp corners, hard borders or dense, crowded layouts.",
+      "Don't use stock photos or invented imagery of children."
+    ]
+  }
+}
